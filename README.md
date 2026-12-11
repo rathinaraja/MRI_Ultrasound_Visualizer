@@ -41,13 +41,13 @@ Build a Python framework that, for each case in the dataset, produces:
 - **A single combined summary image** — the 3D scene and all three 2D views together, in one file.
 - **The highest-b-value diffusion series**, exported to NIfTI for downstream analysis.
 
-All of this from raw DICOM + STL + spreadsheet data — no manual 3D Slicer steps.
+All these are generated from raw DICOM + STL + spreadsheet data — no manual 3D Slicer steps.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Dataset
 
-This framework is built around TCIA's [`Prostate-MRI-US-Biopsy`](https://www.cancerimagingarchive.net/collection/prostate-mri-us-biopsy/) collection: MR + ultrasound DICOM, STL surface meshes (prostate + target ROIs), Slicer biopsy-overlay files, and a spreadsheet of per-core tip/base coordinates and Gleason scores.
+This framework is built around TCIA's [`Prostate-MRI-US-Biopsy`](https://www.cancerimagingarchive.net/collection/prostate-mri-us-biopsy/) collection: MRI + ultrasound DICOM, STL surface meshes (prostate + target ROIs), Slicer biopsy-overlay files, and a spreadsheet of per-core tip/base coordinates and Gleason scores.
 
 To download the dataset, go to [`MRI_Ultrasound_Visualizer/dataset`](https://github.com/rathinaraja/MRI_Ultrasound_Visualizer/tree/main/dataset). The `dataset` directory contains the files required for the MRI–ultrasound visualization workflow. Download the repository or the relevant contents of this folder before running the visualizer.
 
